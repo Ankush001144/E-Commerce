@@ -1,0 +1,79 @@
+*{
+    margin: 0px;
+}
+#he1{
+    background-color: rgb(245, 231, 215);
+    padding: 4px;
+    display: flex;
+    gap: 750px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 1px 1px 1px black;
+    border: 1px solid black;
+    align-items: center;
+}
+#search{
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: white;
+    color: black;
+    padding: 12px;
+    width: 400px;
+}
+#submit{
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: rgb(103, 103, 247);
+    color: white;
+    padding: 12px;
+}
+#im1{
+    padding: 0px;
+}
+#logo{
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    gap: 15px;
+    font-family: sans-serif;
+}
+#nav{
+    background-color: aliceblue;
+}
+#nav ul{
+    display: flex;
+    padding: 15px;
+    font-size: 20px;
+    gap: 50px;
+    justify-content: center;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#product1{
+    display: flex;
+    gap: 150px;
+    padding: 40px;
+    justify-content: center;
+}
+#product1sub1{
+    font-size: 25px;
+}
+#hr{
+    height: 2px;
+    background-color: black;
+}
+#pd1{
+    border: 2px solid black;
+    padding-left: 200px;
+    padding-right: 200px;
+    padding-top: 20px;
+    padding-bottom: 25px;
+    background-color: aliceblue;
+}
+
+
+
+
